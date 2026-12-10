@@ -27,6 +27,8 @@ https://mcp.heymetra.com/mcp
 
 > Where are impressions high and clicks low?
 
+> How many clicks did AI Overviews and AI Mode send us last month, and to which pages?
+
 > How did clicks and average position move over the last 30 days?
 
 > Did impressions fall this month compared with last month?
@@ -232,7 +234,7 @@ Permissions are switched on per connection, and one you leave off is a tool your
 </details>
 
 <details>
-<summary>A question about backlinks, Core Web Vitals or AI Overviews is refused.</summary>
+<summary>A question about backlinks or Core Web Vitals is refused.</summary>
 
 **Why:** Search Console shows those in its own interface and publishes no API for them. Nothing can read them on your behalf.
 
@@ -258,7 +260,7 @@ The reason to read Google Search Console through HeyMetra rather than through a 
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · **Google Search Console** · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
